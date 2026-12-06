@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>המומחים | עמדות טעינה</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080f19;color:white;line-height:1.7}
+header{padding:22px 8%;background:#0c1929;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:29px;font-weight:900}
+.logo span{color:#27c8b8}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{text-align:center;padding:100px 20px;background:linear-gradient(135deg,#10243a,#12616a,#08121f)}
+.hero h1{font-size:55px;margin:20px 0}
+.hero h1 span{color:#36d5c4}
+.hero p{font-size:19px;color:#d2e0e8}
+.btn{display:inline-block;background:#24bcae;color:#06151b;padding:15px 30px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:25px;border:0;cursor:pointer}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:750px;margin:35px auto 0}
+.offer{padding:28px;background:#111f30;border:1px solid #36d5c4;border-radius:16px}
+.offer h2{font-size:23px;color:#36d5c4;margin-bottom:12px}
+.offer .price{display:block;font-size:42px;color:#36d5c4;font-weight:bold}
+.offer .old{color:#b7c4cf;font-size:20px}
+.offer p{font-size:17px}
+section{padding:80px 8%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:36px}
+.heading p{color:#9baebe}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.card{background:#111f30;padding:35px;border:1px solid #ffffff15;border-radius:15px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#27c8b8}
+.icon{font-size:45px}
+.card h3{color:#36d5c4;margin:15px 0}
+.card p{color:#bdcbd7}
+.about{text-align:center;background:#101e2d}
+.about p{max-width:750px;margin:auto;color:#c5d2dc}
+.reviews{background:#0b1726}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.review-card{background:#111f30;padding:25px;border-radius:14px;border:1px solid #ffffff15}
+.stars{color:#f5c542;font-size:24px}
+.review-card p{color:#c5d2dc;margin:12px 0}
+.review-form{max-width:650px;margin:40px auto 0;background:#111f30;padding:30px;border-radius:15px}
+.review-form input,.review-form textarea,.review-form select{width:100%;padding:14px;margin:10px 0;border-radius:8px;border:1px solid #33475d;background:#0a1523;color:white;font-size:16px}
+.review-form textarea{height:110px}
+.contact{text-align:center;background:#0c1929}
+.contact h2{font-size:35px}
+footer{text-align:center;padding:25px;background:#050b13;color:#9aaabb}
+.whatsapp{position:fixed;bottom:25px;right:25px;width:65px;height:65px;border-radius:50%;background:#25D366;color:white;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;box-shadow:0 5px 25px #0008;z-index:100}
+@media(max-width:650px){
+header{flex-direction:column;gap:12px}
+nav a{font-size:13px;margin:5px}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">המומחים<span>.</span></div>
+<nav>
+<a href="#services">השירותים</a>
+<a href="#about">אודות</a>
+<a href="#reviews">ביקורות</a>
+<a href="#contact">יצירת קשר</a>
+</nav>
+</header>
+
+<div class="hero">
+<p>EXPERTS | TECHNOLOGY | QUALITY</p>
+<h1>העתיד מתחיל <span>כאן.</span></h1>
+<p>התקנת עמדות טעינה לרכבים חשמליים ברמה הגבוהה ביותר.</p>
+
+<div class="offers">
+<div class="offer">
+<h2>⚡ עמדות טעינה</h2>
+<p>עמדות טעינה לרכבים חשמליים</p>
+<span class="price">החל מ־3,500 ₪</span>
+<p>בהתאם לדגם ולתנאי ההתקנה</p>
+<a class="btn" href="https://wa.me/972504964968">לפרטים נוספים</a>
+</div>
+
+<div class="offer">
+<h2>🎯 הצעת מחיר</h2>
+<p>מבצע מיוחד לתושבי בת ים ואשדוד</p>
+<span class="price">150 ₪</span>
+<span class="old"><del>במקום 350 ₪</del></span>
+<p>להצעת מחיר</p>
+<a class="btn" href="https://wa.me/972504964968">קבלו הצעת מחיר</a>
+</div>
+</div>
+</div>
+
+<section id="services">
+<div class="heading">
+<h2>השירותים שלנו</h2>
+<p>מקצועיות. איכות. אמינות.</p>
+</div>
+<div class="services">
+<div class="card">
+<div class="icon">⚡</div>
+<h3>התקנת עמדות טעינה</h3>
+<p>ייעוץ והתקנת עמדות טעינה לרכבים חשמליים בהתאם לצורכי הלקוח.</p>
+</div>
+<div class="card">
+<div class="icon">🏠</div>
+<h3>טעינה לבית ולעסק</h3>
+<p>פתרונות טעינה מתקדמים לבתים פרטיים, בניינים ועסקים.</p>
+</div>
+<div class="card">
+<div class="icon">🔋</div>
+<h3>ייעוץ והתאמה אישית</h3>
+<p>התאמת פתרון הטעינה המתאים לרכב ולתשתית החשמל.</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="heading"><h2>נעים להכיר – המומחים</h2></div>
+<p>אנחנו מתמחים בהתקנת עמדות טעינה לרכבים חשמליים. אנו שמים דגש על מקצועיות, אמינות, איכות ושירות אישי לכל לקוח.</p>
+</section>
+
+<section class="reviews" id="reviews">
+<div class="heading">
+<h2>מה הלקוחות אומרים?</h2>
+<p>נשמח לשמוע גם את חוות הדעת שלכם</p>
+</div>
+<div class="review-grid" id="reviewList"></div>
+<form class="review-form" id="reviewForm">
+<h2>השאירו לנו ביקורת</h2>
+<input id="reviewName" type="text" placeholder="השם שלכם" required>
+<select id="reviewRating">
+<option value="5">★★★★★ - מצוין</option>
+<option value="4">★★★★ - טוב מאוד</option>
+<option value="3">★★★ - טוב</option>
+<option value="2">★★ - בינוני</option>
+<option value="1">★ - דורש שיפור</option>
+</select>
+<textarea id="reviewText" placeholder="כתבו את חוות הדעת שלכם..." required></textarea>
+<button class="btn" type="submit">פרסום ביקורת</button>
+</form>
+</section>
+
+<section class="contact" id="contact">
+<h2>מוכנים לעבור לטעינה חכמה?</h2>
+<p>בת ים | אשדוד</p>
+<a class="btn" href="https://wa.me/972504964968">דברו איתנו בוואטסאפ</a>
+</section>
+
+<footer>© 2026 המומחים | כל הזכויות שמורות</footer>
+
+<a class="whatsapp" href="https://wa.me/972504964968" target="_blank">✆</a>
+
+<script>
+const form=document.getElementById('reviewForm');
+const list=document.getElementById('reviewList');
+
+form.addEventListener('submit',function(e){
+e.preventDefault();
+const name=document.getElementById('reviewName').value.trim();
+const rating=Number(document.getElementById('reviewRating').value);
+const review=document.getElementById('reviewText').value.trim();
+if(!name||!review)return;
+
+const card=document.createElement('div');
+card.className='review-card';
+const stars=document.createElement('div');
+stars.className='stars';
+stars.textContent='★'.repeat(rating);
+const paragraph=document.createElement('p');
+paragraph.textContent=review;
+const author=document.createElement('strong');
+author.textContent=name;
+card.append(stars,paragraph,author);
+list.prepend(card);
+form.reset();
+alert('תודה רבה על הביקורת!');
+});
+</script>
+
+</body>
+	</html>
